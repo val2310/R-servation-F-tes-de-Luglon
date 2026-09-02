@@ -3284,6 +3284,13 @@ main:has(> .page-section--footer-band:last-child) + .site-footer {
          les deux décrivent le même moment, pour deux moteurs différents. */
       animation-range: cover 18% cover 40%;
     }
+
+    @media (max-width: 859px) {
+      .reveal-css [data-reveal] {
+        animation-range: entry 0% cover 25%;
+      }
+    }
+    
     /* Mêmes @keyframes que la branche IntersectionObserver ci-dessus. */
     @media (min-width: 760px) {
       .reveal-css [data-reveal="left"]  { animation-name: fadeInLeft; }
